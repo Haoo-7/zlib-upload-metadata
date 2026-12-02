@@ -200,7 +200,16 @@ act click "@e<N>"
 
 ## 6. 封面
 
-判断有没有封面：`!!document.querySelector('input[name="coverUpd"][value="book"]')`。
+判断封面状态要看两件事，缺一不可：
+
+1. `input[name="coverUpd"][value="book"]` 是否存在 —— 只说明「有一张封面被选中」
+2. **那张封面是不是真的书影** —— Z-Library 会给缺封面的书自动生成一张纯色渐变 + 书名文字的占位封面
+   （紫/粉/绿渐变，右下角带羽毛图案），它和真实书封一样会生成 `value="book"` 的 radio 并被默认选中
+
+所以「`coverUpd[value=book]` 有值」**不等于**「有真封面」。判断只能靠打开弹窗目视：
+选中的那张是扫描书影还是纯色渐变加文字。批量脚本无法可靠区分这点（封面在 shadow DOM 里用 blob 渲染，
+DOM 侧读不到源图地址），有疑问就逐本截图看。
+
 **不要**用 "Sorry, looks like the file cover isn't available" 判断 —— 那是每个弹窗都有的模板占位卡。
 
 Z-Library 自带的两个补封面入口都不可靠：
