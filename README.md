@@ -26,13 +26,13 @@ zlib-upload-metadata 是一个 Agent Skill：让 AI Agent 通过 bsk CLI 驱动�
 **交给 Agent**：把这个仓库地址丢给它，说「装这个 skill」即可。
 
 ```bash
-npx skills add <owner>/zlib-upload-metadata
+npx skills add Haoo-7/zlib-upload-metadata
 ```
 
 或者直接 clone 到你的 skills 目录（各宿主的放置路径不同，按你所用的 Agent 文档来）：
 
 ```bash
-git clone https://github.com/<owner>/zlib-upload-metadata
+git clone https://github.com/Haoo-7/zlib-upload-metadata
 ```
 
 **运行时依赖**：[Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) 提供的 `bsk` CLI 与浏览器扩展。
