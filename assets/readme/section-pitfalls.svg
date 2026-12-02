@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-labelledby="pitfalls-title">
+  <title id="pitfalls-title">踩坑与兼容</title>
+  <rect width="1200" height="120" fill="#F5F1E8"/>
+  <g font-family="-apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="500">
+    <text x="48" y="70" fill="#5C6B63">02</text>
+    <text x="330" y="70" fill="#5C6B63" letter-spacing="3">PITFALLS</text>
+    <text x="600" y="70" fill="#0F2E2A">SYNC  /  VERIFY  /  MANUAL PUBLISH</text>
+  </g>
+  <text x="112" y="74" fill="#0F2E2A" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700">踩坑与兼容</text>
+  <g stroke="#D8D2C4" stroke-width="2">
+    <line x1="88" y1="38" x2="88" y2="82"/>
+    <line x1="500" y1="38" x2="500" y2="82"/>
+    <line x1="48" y1="102" x2="1152" y2="102"/>
+  </g>
+  <rect x="1096" y="30" width="12" height="58" fill="#0F2E2A"/>
+  <rect x="1114" y="22" width="16" height="66" fill="#D8D2C4"/>
+  <rect x="1136" y="36" width="10" height="52" fill="#5C6B63"/>
+  <line x1="1074" y1="60" x2="1160" y2="60" stroke="#C9622F" stroke-width="4"/>
+</svg>
