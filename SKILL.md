@@ -1,6 +1,6 @@
 ---
 name: zlib-upload-metadata
-description: 给 Z-Library 上传队列（FTP Collections / My Uploads）里的书批量补全元数据：书名、作者、分类、语言、出版社、丛书、年份、总页数、简介、ISBN，并可选加「精排版」标记与公众号署名。当用户说"填 z-library 上传信息/补充书目信息/把某本书的元数据填一下/上传队列填表"时使用；不要用于非 Z-Library 的上传站点、只查书目不写回页面的场景，或不涉及浏览器自动化的手工整理。
+description: 给 Z-Library 上传队列（FTP Collections / My Uploads）里的书批量补全元数据：书名、作者、分类、语言、出版社、丛书、年份、总页数、简介、ISBN，并可选给标题或简介加整理者署名（格式由用户定）。当用户说"填 z-library 上传信息/补充书目信息/把某本书的元数据填一下/上传队列填表"时使用；不要用于非 Z-Library 的上传站点、只查书目不写回页面的场景，或不涉及浏览器自动化的手工整理。
 ---
 
 # Z-Library 上传元数据填写
@@ -88,7 +88,7 @@ PDF 类上传才需要 WebSearch 查图书馆 OPAC，关键词：
 字段都有 `name`，直接用 CSS 选择器，比 ref 稳：
 
 ```bash
-act fill "input[name='title']"     --value "书名（精排版标记）"
+act fill "input[name='title']"     --value "书名"
 act fill "input[name='author']"    --value "作者"          # 去掉"著/编"，多个作者用 ", " 分隔
 act fill "input[name='publisher']" --value "出版社"
 act fill "input[name='series']"    --value "丛书名"
@@ -97,7 +97,9 @@ act fill "input[name='pages']"     --value "715"
 act fill "input[name='isbn[]']"    --value "9627572578"    # ISBN-10 或 13 都行，不要带连字符
 ```
 
-**Title 加标记的惯例**（用户要求时才加）：`书名({{YOUR_TAG}}精排)`。Z-Library 前端的括号规范化会把全角 `（）` 转成半角 `()`，改不掉。
+**标题署名（可选，用户明确要求时才加）**：格式由用户定，常见做法是在书名末尾用中点追加，
+如 `书名 · 某某`。不建议用圆括号包署名 —— Z-Library 会把全角 `（）` 规范化成半角 `()`，
+和书名自带的括号（如「增订本」「修订版」）连在一起会变成 `(增订本)(某某)`，很难看。
 
 ### 4.1 Category —— 最大的坑
 
@@ -172,7 +174,7 @@ window.jQuery('#description').trumbowyg('html', '<p>第一段</p><p>第二段</p
 ```
 <p>【内容提要】…（来自图书馆 OPAC 的内容提要，改写通顺）</p>
 <p>作者，编者。出版地：出版社，出版年。页数。</p>
-<p>【版本说明】本版由 {{CONTRIBUTOR}} 采用 PaddleOCR 重新识别文字并精校排版（{{YOUR_TAG}}精排），带可检索、可复制的文本层，版面经重新整理，便于阅读、检索与引用。</p>
+<p>【版本说明】本版由 {{CONTRIBUTOR}} 整理，带可检索、可复制的文本层，版面经重新整理，便于阅读、检索与引用。</p>
 <p>整理者公众号：{{YOUR_ACCOUNT}}（一句话介绍），欢迎关注交流。</p>
 ```
 

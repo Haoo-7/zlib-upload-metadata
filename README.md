@@ -71,7 +71,7 @@ git clone https://github.com/Haoo-7/zlib-upload-metadata
    bsk session stop "$SID"
    ```
 
-模板占位符中，`{{YOUR_TAG}}` 是精排标记前缀，`{{CONTRIBUTOR}}` 是整理者署名，`{{YOUR_ACCOUNT}}` 是账号展示名；按需替换，Title 的精排标记只在你明确要求时添加。
+模板占位符中，`{{CONTRIBUTOR}}` 是整理者署名、`{{YOUR_ACCOUNT}}` 是账号展示名；按需替换。**标题署名是可选的**，格式由自己定（常见做法是 `书名 · 署名`），只在你明确要求时才加。
 
 <img src="assets/readme/section-pitfalls.svg" width="100%" alt="它踩过的坑">
 
