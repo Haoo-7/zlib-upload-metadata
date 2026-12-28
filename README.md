@@ -1,9 +1,9 @@
 <img src="assets/readme/hero.svg" width="100%" alt="zlib-upload-metadata：用 AI Agent 和浏览器自动化批量补全 Z-Library 上传元数据">
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-Agent%20Skill-115e59?style=flat&labelColor=454545" alt="类型: Agent Skill"> <img src="https://img.shields.io/badge/%E6%B5%8F%E8%A7%88%E5%99%A8%E9%A9%B1%E5%8A%A8-bsk%20CLI%200.6.0-115e59?style=flat&labelColor=454545" alt="浏览器驱动: bsk CLI 0.6.0"> <img src="https://img.shields.io/badge/%E5%8D%8F%E8%AE%AE%E7%89%88%E6%9C%AC-protocol%202.0-115e59?style=flat&labelColor=454545" alt="协议版本: protocol 2.0">
+  <img src="https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-Agent%20Skill-0e7490?style=flat&labelColor=454545" alt="类型: Agent Skill"> <img src="https://img.shields.io/badge/%E6%B5%8F%E8%A7%88%E5%99%A8%E9%A9%B1%E5%8A%A8-bsk%20CLI%200.6.0-c2410c?style=flat&labelColor=454545" alt="浏览器驱动: bsk CLI 0.6.0"> <img src="https://img.shields.io/badge/%E5%8D%8F%E8%AE%AE%E7%89%88%E6%9C%AC-protocol%202.0-0e7490?style=flat&labelColor=454545" alt="协议版本: protocol 2.0">
   <br>
-  <img src="https://img.shields.io/badge/%E6%94%AF%E6%8C%81%E6%B5%8F%E8%A7%88%E5%99%A8-Edge%20%7C%20Chrome-115e59?style=flat&labelColor=454545" alt="支持浏览器: Edge | Chrome"> <img src="https://img.shields.io/badge/%E5%85%83%E6%95%B0%E6%8D%AE%E6%9D%A5%E6%BA%90-EPUB%20OPF%20%7C%20PDF%20%C2%B7%20OPAC-115e59?style=flat&labelColor=454545" alt="元数据来源: EPUB OPF | PDF · OPAC"> <a href="https://github.com/Haoo-7/zlib-upload-metadata/blob/main/LICENSE"><img src="https://img.shields.io/badge/MIT-115e59?style=flat" alt="MIT"></a>
+  <img src="https://img.shields.io/badge/%E6%94%AF%E6%8C%81%E6%B5%8F%E8%A7%88%E5%99%A8-Edge%20%7C%20Chrome-1d4ed8?style=flat&labelColor=454545" alt="支持浏览器: Edge | Chrome"> <img src="https://img.shields.io/badge/%E5%85%83%E6%95%B0%E6%8D%AE%E6%9D%A5%E6%BA%90-EPUB%20OPF%20%7C%20PDF%20%C2%B7%20OPAC-0e7490?style=flat&labelColor=454545" alt="元数据来源: EPUB OPF | PDF · OPAC"> <a href="https://github.com/Haoo-7/zlib-upload-metadata/blob/main/LICENSE"><img src="https://img.shields.io/badge/MIT-a16207?style=flat" alt="MIT"></a>
 </p>
 
 zlib-upload-metadata 是一个 Agent Skill：让 AI Agent 通过 bsk CLI 驱动你已登录的浏览器，批量补全 Z-Library 上传队列的书目元数据。
